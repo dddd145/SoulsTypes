@@ -1,5 +1,7 @@
 # Souls Types
 
+デプロイURL:https://dddd145.github.io/SoulsTypes/
+
 タイピング入力でガード・パリィ・攻撃を行うブラウザ向けボスバトルゲーム。
 
 ## 特徴
